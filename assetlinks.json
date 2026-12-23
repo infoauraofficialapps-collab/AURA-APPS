@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.aura.messenger",
+        "sha256_cert_fingerprints": ["0F:14:2B:6C:C0:B1:50:37:FB:43:37:89:D2:86:19:C6:22:C7:8A:43:40:FE:4F:07:06:8B:A7:C9:D3:60:EC:A5"]
+      }
+    }]
